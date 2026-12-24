@@ -2,10 +2,10 @@
   name: "Enerlyta",
   legalName: "Enerlyta",
   description:
-    "Enerlyta is an energy intelligence platform that helps organisations understand consumption, expenditure, performance, and future demand across their facilities and energy sources.",
+    "Enerlyta is an AI-powered energy intelligence platform that helps organisations understand, analyse and optimise their energy operations through intelligent insights, predictive analytics and data-driven recommendations.",
   url: "https://enerlyta.example",
   contactEmail: "hello@enerlyta.example",
-  demoLabel: "Interactive demo · Sample data",
+  demoLabel: "AI intelligence demo",
   demoOrganisation: "Northstar Properties",
   primaryCta: { label: "Explore the demo", href: "/demo" },
   secondaryCta: { label: "Contact the team", href: "/contact" },

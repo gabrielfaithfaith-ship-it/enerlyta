@@ -30,7 +30,7 @@ export default function SourcesPage() {
 
       <div className="grid gap-5 xl:grid-cols-[1.15fr_0.85fr]">
         <Panel
-          title="Energy mix"
+          title="AI energy source intelligence"
           subtitle="Consumption converted to kWh for a consistent comparison"
         >
           <SourceBreakdown items={filtered} />
@@ -40,7 +40,7 @@ export default function SourcesPage() {
           </p>
         </Panel>
 
-        <Panel title="Source detail" subtitle="Select a source to inspect its measurement basis">
+        <Panel title="Source intelligence detail" subtitle="Select a source to inspect its measurement basis">
           {active ? (
             <div className="space-y-5">
               <div className="flex flex-wrap gap-1.5">
@@ -107,7 +107,7 @@ export default function SourcesPage() {
       </div>
 
       <Panel
-        title="Consumption and cost by source"
+        title="AI source breakdown"
         subtitle="Full breakdown for the selected facility and period"
       >
         <div className="overflow-x-auto">

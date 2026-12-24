@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 type Category = "all" | "consumption" | "cost" | "performance";
 const categories: { id: Category; label: string }[] = [
-  { id: "all", label: "All findings" },
+  { id: "all", label: "All AI findings" },
   { id: "consumption", label: "Consumption" },
   { id: "cost", label: "Cost" },
   { id: "performance", label: "Performance" },
@@ -27,8 +27,9 @@ export default function IntelligencePage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-[70ch] text-[13px] leading-[1.6] text-[var(--ink-muted)]">
-          Each finding connects an observation to the data behind it, why it matters, and a suggested
-          next step — a prompt for investigation, not a confirmed diagnosis.
+          Each AI-detected finding explains what the AI identified, the pattern behind it, why it
+          matters, its potential operational impact, and the recommended investigation — a prompt
+          for review, not a confirmed diagnosis.
         </p>
         <InsightLabel />
       </div>
@@ -60,13 +61,13 @@ export default function IntelligencePage() {
       {results.length === 0 ? (
         <Panel>
           <p className="text-[13px] text-[var(--ink-muted)]">
-            No findings match the selected category and facility. Choose another category or set the
-            facility filter to all facilities.
+            No AI findings match the selected category and facility. Choose another category or set
+            the facility filter to all facilities.
           </p>
         </Panel>
       ) : (
         <div className="grid gap-5 xl:grid-cols-[0.9fr_1.1fr]">
-          <Panel title="Finding feed" subtitle={`${results.length} findings`}>
+          <Panel title="AI finding feed" subtitle={`${results.length} AI-detected findings`}>
             <ul className="divide-y divide-[var(--line)]">
               {results.map((finding) => {
                 const active = selected?.id === finding.id;
@@ -102,7 +103,7 @@ export default function IntelligencePage() {
             <Panel title={selected.title} subtitle={selected.context} action={<InsightLabel />}>
               <div className="space-y-6 text-[14px] leading-[1.65]">
                 <div>
-                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Observation</h3>
+                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">What AI detected</h3>
                   <p className="mt-2 text-[var(--ink)]">{selected.observation}</p>
                 </div>
                 <div className="border-t border-[var(--line)] pt-5">
@@ -110,7 +111,7 @@ export default function IntelligencePage() {
                   <p className="mt-2 text-[var(--ink-muted)]">{selected.whyItMatters}</p>
                 </div>
                 <div className="border-t border-[var(--line)] pt-5">
-                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Suggested next step</h3>
+                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Recommended investigation</h3>
                   <p className="mt-2 text-[var(--ink-muted)]">{selected.nextStep}</p>
                 </div>
                 <div className="grid gap-4 border-t border-[var(--line)] pt-5 sm:grid-cols-2">

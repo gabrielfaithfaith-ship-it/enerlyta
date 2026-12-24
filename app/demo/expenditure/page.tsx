@@ -31,18 +31,18 @@ export default function ExpenditurePage() {
           meta={data.comparison.hasPrevious ? `${period.label} vs preceding period` : "No prior period in dataset"}
         />
         <MetricTile
-          label="Largest cost driver"
+          label="Primary cost driver"
           value={driver?.label ?? "—"}
           meta={driver ? `${formatCurrency(driver.costUsd)} · ${formatPercent((driver.costUsd / Math.max(1, data.expenditure)) * 100)} of spend` : undefined}
         />
       </div>
 
-      <Panel title="Expenditure trend" subtitle="Monthly spend across purchased sources">
+      <Panel title="Intelligent expenditure trend" subtitle="AI-analysed monthly spend across purchased sources">
         <ConsumptionTrendChart data={data.monthly} view="cost" height={290} />
       </Panel>
 
       <div className="grid gap-5 xl:grid-cols-2">
-        <Panel title="Cost by energy source" subtitle="Solar generation and battery discharge carry zero direct purchase cost">
+        <Panel title="AI cost attribution by source" subtitle="Solar generation and battery discharge carry zero direct purchase cost">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[400px] border-collapse text-left text-[13px]">
               <thead>
@@ -87,7 +87,7 @@ export default function ExpenditurePage() {
           )}
         </Panel>
 
-        <Panel title="Cost by facility" subtitle="Purchased energy expenditure for the selected period">
+        <Panel title="AI cost comparison by facility" subtitle="Purchased energy expenditure for the selected period">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[400px] border-collapse text-left text-[13px]">
               <thead>
@@ -120,7 +120,7 @@ export default function ExpenditurePage() {
         </Panel>
       </div>
 
-      <Panel title="What drives the cost picture" subtitle="Context for interpreting the figures above">
+      <Panel title="AI cost-driver intelligence" subtitle="Context for interpreting the figures above">
         <div className="grid gap-6 text-[13px] leading-[1.65] text-[var(--ink-muted)] md:grid-cols-3">
           <div>
             <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Source mix</h3>

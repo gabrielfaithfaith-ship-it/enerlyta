@@ -23,10 +23,10 @@ export default function DemoOverviewPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--ink-soft)]">
-            Northstar Properties · Portfolio summary
+            Northstar Properties · AI portfolio summary
           </p>
           <p className="mt-1 text-[13px] text-[var(--ink-muted)]">
-            Totals recalculate from the same records used across every section.
+            Totals and AI insights update with the selected facility, period, and source.
           </p>
         </div>
         <SourceFilter />
@@ -45,12 +45,12 @@ export default function DemoOverviewPage() {
           tone="brand"
         />
         <MetricTile
-          label="Avg cost per unit"
+          label="Avg purchased unit cost"
           value={`$${data.unitCost.toFixed(3)} / kWh`}
           meta="Purchased grid, gas & generator"
         />
         <MetricTile
-          label="Vs baseline"
+          label="Baseline variance"
           value={formatPercent(baselineVariance)}
           meta="Vs baseline reference"
         />
@@ -58,8 +58,8 @@ export default function DemoOverviewPage() {
 
       <div className="grid gap-5 xl:grid-cols-[1.5fr_1fr]">
         <Panel
-          title="Consumption trend"
-          subtitle="Monthly kWh across the selected sources"
+          title="Intelligent consumption analysis"
+          subtitle="Monthly kWh analysed across the selected sources"
           action={
             <span className="font-mono text-[11px] text-[var(--ink-soft)]">
               Peak: {data.peak?.month} · {formatNumber(data.peak?.consumptionKwh ?? 0)} kWh
@@ -74,27 +74,27 @@ export default function DemoOverviewPage() {
           </div>
         </Panel>
 
-        <Panel title="Energy source breakdown" subtitle="Share of consumption and cost">
+        <Panel title="AI source intelligence" subtitle="Consumption and cost contribution by source">
           <SourceBreakdown items={data.mix} />
         </Panel>
       </div>
 
       <div className="grid gap-5 xl:grid-cols-[1.15fr_0.85fr]">
         <Panel
-          title="Facility comparison"
-          subtitle="Calculated from the current facility, period, and source selection"
+          title="AI facility performance"
+          subtitle="AI-compared using the current facility, period, and source selection"
           action={
             <Link
               href="/demo/performance"
               className="inline-flex items-center gap-1 text-[12px] font-medium text-[var(--brand-deep)] hover:text-[var(--ink)]"
             >
-              Performance view <ArrowUpRight className="size-3.5" aria-hidden="true" />
+              Performance intelligence <ArrowUpRight className="size-3.5" aria-hidden="true" />
             </Link>
           }
         >
           {data.facilityBreakdown.length === 0 ? (
             <p className="text-[13px] text-[var(--ink-muted)]">
-              No facility matches the selected source filter.
+              No facilities match the selected source filter. Try another source.
             </p>
           ) : (
             <div className="overflow-x-auto">
@@ -132,21 +132,21 @@ export default function DemoOverviewPage() {
         </Panel>
 
         <Panel
-          title="Recent findings"
-          subtitle="Latest patterns from the intelligence centre"
+          title="AI-detected operational findings"
+          subtitle="Patterns identified in the AI intelligence centre"
           action={
             <Link
               href="/demo/intelligence"
               className="inline-flex items-center gap-1 text-[12px] font-medium text-[var(--brand-deep)] hover:text-[var(--ink)]"
             >
-              Intelligence centre <ArrowUpRight className="size-3.5" aria-hidden="true" />
+              AI intelligence centre <ArrowUpRight className="size-3.5" aria-hidden="true" />
             </Link>
           }
         >
           <div className="space-y-4">
             {visibleFindings.length === 0 && (
               <p className="text-[13px] text-[var(--ink-muted)]">
-                No findings for the selected facility.
+                No AI-detected findings for the selected facility.
               </p>
             )}
             {visibleFindings.map((finding) => (
@@ -165,7 +165,7 @@ export default function DemoOverviewPage() {
         </Panel>
       </div>
 
-      <Panel title="Performance summary" subtitle="Defined indicators, not efficiency verdicts">
+      <Panel title="AI performance summary" subtitle="Defined indicators and AI-detected patterns, not efficiency verdicts">
         <div className="grid gap-5 text-[13px] md:grid-cols-3">
           <div>
             <p className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Highest intensity</p>
@@ -187,9 +187,9 @@ export default function DemoOverviewPage() {
           </div>
           <div>
             <p className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Baseline note</p>
-            <p className="mt-2 font-medium text-[var(--ink)]">Example reference only</p>
+            <p className="mt-2 font-medium text-[var(--ink)]">Reference baseline</p>
             <p className="mt-1 text-[12px] text-[var(--ink-muted)]">
-              Deviations are prompts to investigate, not confirmed faults.
+              AI-flagged deviations are prompts to investigate, not confirmed faults.
             </p>
           </div>
         </div>

@@ -11,11 +11,11 @@ import { cn } from "@/lib/utils";
 type ReportId = "overview" | "consumption" | "expenditure" | "facilities" | "sources";
 
 const reportTypes: { id: ReportId; title: string; description: string }[] = [
-  { id: "overview", title: "Energy overview", description: "Headline consumption, expenditure, unit cost, and baseline context" },
-  { id: "consumption", title: "Consumption analysis", description: "Monthly trend, peak period, and time-series values" },
-  { id: "expenditure", title: "Expenditure analysis", description: "Spend by source and facility with unit-rate context" },
-  { id: "facilities", title: "Facility comparison", description: "Energy intensity and baseline variance across facilities" },
-  { id: "sources", title: "Energy-source breakdown", description: "Supply mix, consumption shares, and measurement basis" },
+  { id: "overview", title: "AI energy overview", description: "Headline consumption, expenditure, unit cost, and baseline context" },
+  { id: "consumption", title: "AI consumption analysis", description: "Monthly trend, peak period, and time-series values" },
+  { id: "expenditure", title: "AI expenditure analysis", description: "Spend by source and facility with unit-rate context" },
+  { id: "facilities", title: "AI facility comparison", description: "Energy intensity and baseline variance across facilities" },
+  { id: "sources", title: "AI source breakdown", description: "Supply mix, consumption shares, and measurement basis" },
 ];
 
 export default function ReportsPage() {
@@ -27,7 +27,7 @@ export default function ReportsPage() {
 
   const reportText = useMemo(() => {
     const lines: string[] = [
-      "ENERLYTA — ENERGY REPORT",
+      "ENERLYTA — AI ENERGY INTELLIGENCE REPORT",
       "NORTHSTAR PROPERTIES",
       "".padEnd(56, "="),
       `Report type: ${reportTypes.find((r) => r.id === selected)?.title}`,
@@ -81,13 +81,13 @@ export default function ReportsPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-[70ch] text-[13px] leading-[1.6] text-[var(--ink-muted)]">
-          Preview and download reports for the current facility, period, and source selection.
-          Files are generated in your browser — nothing is uploaded or stored.
+          Preview and download AI intelligence reports for the current facility, period, and source
+          selection. Files are generated in your browser — nothing is uploaded or stored.
         </p>
       </div>
 
       <div className="grid gap-5 xl:grid-cols-[0.72fr_1.28fr]">
-        <Panel title="Report types" subtitle="Select a report to preview its content">
+        <Panel title="AI report types" subtitle="Select a report to preview its content">
           <ul className="space-y-2">
             {reportTypes.map((report) => {
               const active = selected === report.id;
@@ -131,7 +131,7 @@ export default function ReportsPage() {
               className="inline-flex h-9 items-center gap-2 rounded-[4px] bg-[var(--brand)] px-3.5 text-[13px] font-medium text-white hover:bg-[var(--brand-deep)] enabled:active:scale-[0.96]"
             >
               <Download className="size-4" aria-hidden="true" />
-              Download demo report
+              Download intelligence report
             </button>
           }
         >

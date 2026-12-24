@@ -42,7 +42,7 @@ export default function ConsumptionPage() {
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-        <MetricTile label="Total consumption" value={`${formatNumber(data.consumption)} kWh`} meta="Selected facilities, period & sources" tone="brand" />
+        <MetricTile label="Total consumption" value={`${formatNumber(data.consumption)} kWh`} meta="AI-analysed across selected facilities, period & sources" tone="brand" />
         <MetricTile
           label="Peak period"
           value={data.peak ? `${data.peak.month} · ${formatNumber(data.peak.consumptionKwh)} kWh` : "—"}
@@ -61,11 +61,11 @@ export default function ConsumptionPage() {
       </div>
 
       <Panel
-        title="Consumption trend"
+        title="Intelligent consumption analysis"
         subtitle={
           view === "baseline"
-            ? "Monthly total compared with the baseline reference"
-            : "Monthly total across the selected sources"
+            ? "AI baseline comparison: monthly total vs reference"
+            : "Monthly kWh analysed across the selected sources"
         }
         action={
           <div className="inline-flex rounded-[4px] border border-[var(--line-strong)] p-0.5" role="group" aria-label="Chart view">
@@ -113,12 +113,12 @@ export default function ConsumptionPage() {
 
       <div className="grid gap-5 xl:grid-cols-[1.3fr_0.7fr]">
         <Panel
-          title="Monthly supply by source"
+          title="AI source contribution"
           subtitle="Stacked kWh where multiple sources are present"
         >
           <SourceMixChart data={stacked} activeSources={activeSources} height={300} />
         </Panel>
-        <Panel title="Peak-period summary" subtitle="Derived from the selected records">
+        <Panel title="AI peak-period intelligence" subtitle="AI-detected peaks from the selected records">
           <dl className="divide-y divide-[var(--line)] text-[13px]">
             <div className="flex justify-between gap-4 py-3">
               <dt className="text-[var(--ink-muted)]">Peak month</dt>
@@ -143,7 +143,7 @@ export default function ConsumptionPage() {
       </div>
 
       {facilityId === "all" && (
-        <Panel title="Historical comparison by facility" subtitle="Current period against the preceding period">
+        <Panel title="AI facility comparison" subtitle="Intelligent comparison of current vs preceding period">
           <div className="grid gap-4 md:grid-cols-3">
             {data.facilityBreakdown.map((f) => (
               <div key={f.id} className="border border-[var(--line)] p-4">

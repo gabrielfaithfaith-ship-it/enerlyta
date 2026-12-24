@@ -16,9 +16,9 @@ export const footerGroups: { title: string; items: NavItem[] }[] = [
   {
     title: "Product",
     items: [
-      { label: "Platform overview", href: "/platform" },
+      { label: "AI platform overview", href: "/platform" },
       { label: "Solutions", href: "/solutions" },
-      { label: "Interactive demo", href: "/demo" },
+      { label: "AI intelligence demo", href: "/demo" },
     ],
   },
   {
@@ -47,67 +47,67 @@ export const demoNav: DemoNavGroup[] = [
   {
     title: "Overview",
     items: [
-      { key: "overview", label: "Overview", href: "/demo" },
-      { key: "intelligence", label: "Intelligence centre", href: "/demo/intelligence" },
+      { key: "overview", label: "AI overview", href: "/demo" },
+      { key: "intelligence", label: "AI intelligence centre", href: "/demo/intelligence" },
     ],
   },
   {
-    title: "Analytics",
+    title: "AI analytics",
     items: [
-      { key: "consumption", label: "Energy consumption", href: "/demo/consumption" },
-      { key: "expenditure", label: "Energy expenditure", href: "/demo/expenditure" },
-      { key: "performance", label: "Energy performance", href: "/demo/performance" },
-      { key: "sources", label: "Energy sources", href: "/demo/sources" },
+      { key: "consumption", label: "Consumption intelligence", href: "/demo/consumption" },
+      { key: "expenditure", label: "Cost intelligence", href: "/demo/expenditure" },
+      { key: "performance", label: "Performance intelligence", href: "/demo/performance" },
+      { key: "sources", label: "Source intelligence", href: "/demo/sources" },
     ],
   },
   {
-    title: "Prediction & optimisation",
+    title: "Predictive intelligence",
     items: [
-      { key: "forecasting", label: "Forecasting", href: "/demo/forecasting" },
-      { key: "optimisation", label: "Optimisation opportunities", href: "/demo/optimisation" },
+      { key: "forecasting", label: "AI forecasting", href: "/demo/forecasting" },
+      { key: "optimisation", label: "AI optimisation", href: "/demo/optimisation" },
     ],
   },
   {
-    title: "Reporting",
-    items: [{ key: "reports", label: "Reports", href: "/demo/reports" }],
+    title: "Intelligence reports",
+    items: [{ key: "reports", label: "Intelligence reports", href: "/demo/reports" }],
   },
 ];
 
 export const demoPageMeta: Record<string, { title: string; description: string }> = {
   overview: {
-    title: "Overview",
-    description: "A consolidated view of energy consumption, cost, and mix for the selected scope.",
+    title: "AI overview",
+    description: "An AI-first summary of consumption, cost, and source mix for the selected scope.",
   },
   intelligence: {
-    title: "Intelligence centre",
-    description: "Findings with supporting context and suggested next steps.",
+    title: "AI intelligence centre",
+    description: "AI-detected findings with supporting context, operational impact, and suggested next steps.",
   },
   consumption: {
-    title: "Energy consumption",
-    description: "Inspect consumption trends, source contributions, and peak periods.",
+    title: "Consumption intelligence",
+    description: "Intelligent consumption analysis of trends, source contributions, and peak periods.",
   },
   expenditure: {
-    title: "Energy expenditure",
-    description: "Understand energy spend by source, facility, and unit cost.",
+    title: "Cost intelligence",
+    description: "AI-powered expenditure analysis by source, facility, and unit cost.",
   },
   performance: {
-    title: "Energy performance",
-    description: "Compare facilities using defined indicators and review unusual patterns.",
+    title: "Performance intelligence",
+    description: "AI-powered facility performance intelligence using defined indicators and anomaly signals.",
   },
   sources: {
-    title: "Energy sources",
-    description: "Explore the energy mix and the measurement basis for each source category.",
+    title: "Source intelligence",
+    description: "Energy source intelligence: the mix and measurement basis for each source category.",
   },
   forecasting: {
-    title: "Forecasting",
-    description: "Explore projections alongside historical records and stated assumptions.",
+    title: "AI forecasting",
+    description: "AI-powered energy forecasting alongside historical records and stated assumptions.",
   },
   optimisation: {
-    title: "Optimisation opportunities",
-    description: "Prioritised opportunities for investigation, with evidence and explicit assumptions.",
+    title: "AI optimisation",
+    description: "AI-identified optimisation opportunities, prioritised with evidence and explicit assumptions.",
   },
   reports: {
-    title: "Reports",
-    description: "Preview and download a report for the current selection.",
+    title: "Intelligence reports",
+    description: "Preview and download an intelligence report for the current selection.",
   },
 };

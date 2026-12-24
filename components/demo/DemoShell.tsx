@@ -37,10 +37,10 @@ function DemoShellInner({ children }: { children: React.ReactNode }) {
       </div>
       <div className="border-b border-[var(--line)] px-5 py-3">
         <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--ink-soft)]">
-          Interactive demo
+          AI intelligence demo
         </p>
         <p className="mt-1 text-[13px] font-medium text-[var(--ink)]">{siteConfig.demoOrganisation}</p>
-        <p className="mt-0.5 text-[11px] text-[var(--ink-muted)]">Portfolio workspace</p>
+        <p className="mt-0.5 text-[11px] text-[var(--ink-muted)]">AI portfolio workspace</p>
       </div>
 
       <nav aria-label="Demo navigation" className="flex-1 overflow-y-auto px-3 py-4">
@@ -153,7 +153,7 @@ function DemoShellInner({ children }: { children: React.ReactNode }) {
                 onClick={() => setInfoOpen((v) => !v)}
                 aria-expanded={infoOpen}
                 aria-controls="demo-info-panel"
-                aria-label="About this workspace"
+                aria-label="About this AI workspace"
                 className="inline-flex size-9 items-center justify-center rounded-[4px] border border-[var(--line)] bg-[var(--surface)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
               >
                 <Info className="size-4" />
@@ -182,10 +182,11 @@ function DemoShellInner({ children }: { children: React.ReactNode }) {
               id="demo-info-panel"
               className="border-t border-[var(--line)] bg-[var(--brand-soft)] px-4 py-3 text-[12px] leading-[1.6] text-[var(--ink-muted)] md:px-7"
             >
-              <p className="font-medium text-[var(--ink)]">About this workspace</p>
+              <p className="font-medium text-[var(--ink)]">About this AI workspace</p>
               <p className="mt-1 max-w-[95ch]">
-                This workspace runs on a built-in dataset — no live meters, utility accounts, or
-                real buildings are connected. No account is required to explore.
+                This AI intelligence workspace runs on a built-in dataset — no live meters, utility
+                accounts, or real buildings are connected. Findings and projections are precomputed
+                for demonstration. No account is required to explore.
               </p>
             </div>
           )}
@@ -194,7 +195,7 @@ function DemoShellInner({ children }: { children: React.ReactNode }) {
         <main className="mx-auto w-full max-w-[1440px] flex-1 px-4 py-6 md:px-7 md:py-8">
           {children}
           <p className="mt-10 border-t border-[var(--line)] pt-4 font-mono text-[11px] text-[var(--ink-soft)]">
-            Enerlyta interactive demo · Northstar Properties
+            Enerlyta AI intelligence demo · Northstar Properties
           </p>
         </main>
       </div>
@@ -207,7 +208,7 @@ function FilterBar() {
   return (
     <div className="flex flex-wrap items-center gap-3 border-t border-[var(--line)] bg-[var(--bg-subtle)] px-4 py-2.5 md:px-7">
       <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--ink-soft)]">
-        Workspace view
+        Intelligence scope
       </span>
       <label className="flex items-center gap-2 text-[12px] text-[var(--ink-muted)]">
         <span className="sr-only">Facility</span>

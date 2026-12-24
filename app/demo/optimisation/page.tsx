@@ -26,7 +26,7 @@ export default function OptimisationPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-[75ch] text-[13px] leading-[1.6] text-[var(--ink-muted)]">
-          Opportunities for investigation, ranked by priority. Each states its evidence and
+          AI-identified optimisation opportunities, ranked by priority. Each states its evidence and
           assumptions — suggestions to review, not confirmed actions or guaranteed savings.
         </p>
       </div>
@@ -70,8 +70,8 @@ export default function OptimisationPage() {
       {results.length === 0 ? (
         <Panel>
           <p className="text-[13px] text-[var(--ink-muted)]">
-            No opportunities match these filters. Try another priority or category, or select all
-            facilities in the top bar.
+            No AI-identified opportunities match these filters. Try another priority or category, or
+            select all facilities in the top bar.
           </p>
         </Panel>
       ) : (
@@ -97,7 +97,7 @@ export default function OptimisationPage() {
                       {item.opportunity}
                     </h2>
                     <p className="mt-1 text-[12px] text-[var(--ink-muted)]">
-                      {getFacility(item.facilityId)?.name} · Suggested for investigation
+                      {getFacility(item.facilityId)?.name} · AI-identified for investigation
                     </p>
                   </div>
                 </div>

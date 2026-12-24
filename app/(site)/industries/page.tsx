@@ -4,7 +4,7 @@ import { PageHero } from "@/components/marketing/PageHero";
 export const metadata: Metadata = {
   title: "Industries",
   description:
-    "Representative scenarios for how different sectors use energy intelligence — not customer case studies.",
+    "Representative scenarios for how different sectors use AI-powered energy intelligence — not customer case studies.",
 };
 
 const industries = [
@@ -16,7 +16,7 @@ const industries = [
     questions: [
       "Which buildings account for the largest share of portfolio consumption and spend?",
       "How does cost per unit vary across sites, and what explains the difference?",
-      "Where do unusual consumption patterns warrant a closer operational review?",
+      "Where do AI-detected consumption anomalies warrant a closer operational review?",
     ],
   },
   {
@@ -47,7 +47,7 @@ const industries = [
     scenario:
       "Clinical facilities require continuous operation, making visibility into baselines and unusual deviations especially important.",
     questions: [
-      "Which areas or periods deviate from expected demand baselines?",
+      "Which areas or periods do AI-detected anomalies flag against expected demand baselines?",
       "How is expenditure distributed across electricity, gas, and backup fuel?",
       "What context is needed before interpreting a change as an operational issue?",
     ],
@@ -71,7 +71,7 @@ const industries = [
     questions: [
       "When do daily and monthly demand peaks occur, and how stable are they?",
       "How do energy costs per square metre compare across warehouses?",
-      "What demand outlook should be considered before seasonal volume changes?",
+      "What AI-powered demand outlook should be considered before seasonal volume changes?",
     ],
   },
   {
@@ -91,9 +91,9 @@ export default function IndustriesPage() {
   return (
     <>
       <PageHero
-        kicker="Industries"
-        title="Relevant across different kinds of energy operations."
-        description="How different sectors put the platform to work: the operational context that shapes their energy questions, and what teams investigate first."
+        kicker="AI across industries"
+        title="AI energy intelligence for different operations."
+        description="How different sectors put AI intelligence to work: the operational context that shapes their energy questions, and what teams investigate first."
       />
 
       <section className="container-shell py-16 md:py-20">
@@ -116,7 +116,7 @@ export default function IndustriesPage() {
                 </p>
               </div>
               <div>
-                <p className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Questions teams investigate</p>
+                <p className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Questions AI helps teams investigate</p>
                 <ul className="mt-3 space-y-2.5">
                   {industry.questions.map((q) => (
                     <li key={q} className="flex gap-3 text-[14px] leading-[1.6] text-[var(--ink)]">

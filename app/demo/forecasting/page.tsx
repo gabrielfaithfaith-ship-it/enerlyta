@@ -26,8 +26,8 @@ export default function ForecastingPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-[75ch] text-[13px] leading-[1.6] text-[var(--ink-muted)]">
-          Precomputed projections with stated assumptions — a demonstration of the forecasting view,
-          not an operational forecast.
+          AI-powered energy forecasting with precomputed projections and stated assumptions — a
+          demonstration of the forecasting view, not an operational forecast.
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <SourceFilter />
@@ -77,7 +77,7 @@ export default function ForecastingPage() {
       </div>
 
       <Panel
-        title="History vs projection"
+        title="AI forecast: history vs projection"
         subtitle="Solid line: recorded history · Dashed line: projection · Shaded band: projected range"
         action={
           <div className="inline-flex rounded-[4px] border border-[var(--line-strong)] p-0.5" role="group" aria-label="Forecast metric">
@@ -114,7 +114,7 @@ export default function ForecastingPage() {
       </Panel>
 
       <div className="grid gap-5 xl:grid-cols-2">
-        <Panel title="Assumptions behind this example" subtitle="Stated explicitly so the output can be interpreted">
+        <Panel title="Assumptions behind this projection" subtitle="Stated explicitly so the output can be interpreted">
           <ul className="space-y-3 text-[13px] leading-[1.6] text-[var(--ink-muted)]">
             <li className="flex gap-3">
               <span aria-hidden="true" className="mt-2 size-1.5 shrink-0 bg-[var(--brand)]" />
@@ -135,14 +135,14 @@ export default function ForecastingPage() {
           </ul>
         </Panel>
 
-        <Panel title="Uncertainty and appropriate use" subtitle="How to read the projected range">
+        <Panel title="Forecast uncertainty and appropriate use" subtitle="How to read the projected range">
           <p className="text-[13px] leading-[1.65] text-[var(--ink-muted)]">
             The shaded band widens with the forecast horizon to reflect growing uncertainty. It is
             not a statistical confidence interval.
           </p>
           <p className="mt-4 text-[13px] leading-[1.65] text-[var(--ink-muted)]">
-            Use this view to explore how demand and expenditure scenarios are presented — a starting
-            point for discussion ahead of any operational forecasting.
+            Use this view to explore how AI-powered demand and expenditure scenarios are presented —
+            a starting point for discussion ahead of any operational forecasting.
           </p>
         </Panel>
       </div>

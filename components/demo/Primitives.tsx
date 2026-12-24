@@ -104,7 +104,7 @@ export function SourceFilter() {
 export function InsightLabel() {
   return (
     <span className="inline-flex items-center rounded-[3px] border border-[var(--brand-pale)] bg-[var(--brand-soft)] px-2 py-0.5 font-mono text-[10px] text-[var(--brand-deep)]">
-      AI insight
+      AI-detected insight
     </span>
   );
 }

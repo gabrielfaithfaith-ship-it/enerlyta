@@ -7,16 +7,16 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact the Enerlyta team to discuss enterprise access, your facilities, and your energy reporting requirements.",
+    "Contact the Enerlyta team to discuss AI-powered energy intelligence, enterprise access, your facilities, and your reporting requirements.",
 };
 
 export default function ContactPage() {
   return (
     <>
       <PageHero
-        kicker="Enterprise enquiry"
+        kicker="Enterprise AI enquiry"
         title="Contact the team."
-        description="Official access to the customer workspace is reviewed and approved by the team, then invited. Share a little about your organisation to start the conversation."
+        description="Official access to the AI-powered customer workspace is reviewed and approved by the team, then invited. Share a little about your organisation to start the conversation."
       />
 
       <section className="container-shell py-16 md:py-20" id="enterprise-access">
@@ -27,7 +27,7 @@ export default function ContactPage() {
             </h2>
             <ol className="mt-6 divide-y divide-[var(--line)] border-y border-[var(--line)]">
               {[
-                "Explore the public platform and interactive demo.",
+                "Explore the AI platform and interactive demo.",
                 "Contact the team with your organisation's requirements.",
                 "Discuss facilities, energy sources, and data availability.",
                 "Receive an invitation if the platform is a suitable fit.",

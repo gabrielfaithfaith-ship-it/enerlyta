@@ -58,15 +58,15 @@ export default function PerformancePage() {
           meta="Purchased USD per m²"
         />
         <MetricTile
-          label="Patterns flagged"
+          label="AI patterns flagged"
           value={String(patternFindings.length)}
           meta="Prompts for investigation, not diagnoses"
         />
       </div>
 
       <Panel
-        title="Facility comparison"
-        subtitle="Choose the defined indicator used to order and scale the comparison"
+        title="AI facility performance intelligence"
+        subtitle="Select a defined AI indicator to order and scale facility comparisons"
         action={
           <div className="inline-flex flex-wrap rounded-[4px] border border-[var(--line-strong)] p-0.5" role="group" aria-label="Performance indicator">
             {(
@@ -138,7 +138,7 @@ export default function PerformancePage() {
       </Panel>
 
       <div className="grid gap-5 xl:grid-cols-[1fr_1fr]">
-        <Panel title="Unusual-pattern indicator" subtitle="Detected patterns are prompts to investigate">
+        <Panel title="AI anomaly detection" subtitle="AI-detected anomalies are prompts to investigate">
           <div className="space-y-5">
             {patternFindings.map((f) => (
               <div key={f.id} className="border-l-2 border-[var(--warning)] pl-4">
@@ -154,13 +154,13 @@ export default function PerformancePage() {
               </div>
             ))}
             <p className="border-t border-[var(--line)] pt-4 text-[12px] leading-[1.6] text-[var(--ink-soft)]">
-              A detected pattern is not a confirmed equipment fault. Any interpretation requires
+              An AI-detected pattern is not a confirmed equipment fault. Any interpretation requires
               operational context, meter checks, and facility records.
             </p>
           </div>
         </Panel>
 
-        <Panel title="Indicator definitions" subtitle="What each metric means and how it is calculated">
+        <Panel title="AI indicator definitions" subtitle="What each metric means and how it is calculated">
           <dl className="divide-y divide-[var(--line)] text-[13px]">
             <div className="py-3.5">
               <dt className="font-medium text-[var(--ink)]">Energy intensity (kWh/m²)</dt>

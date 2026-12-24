@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: `${siteConfig.name} | Energy intelligence for modern operations`,
+    default: `${siteConfig.name} | AI-powered energy intelligence platform`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
   metadataBase: new URL("https://enerlyta.example"),
   openGraph: {
-    title: `${siteConfig.name} | Energy intelligence for modern operations`,
+    title: `${siteConfig.name} | AI-powered energy intelligence platform`,
     description: siteConfig.description,
     type: "website",
   },

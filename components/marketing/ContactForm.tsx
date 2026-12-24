@@ -86,7 +86,7 @@ export function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           className="w-full rounded-[4px] border border-[var(--line-strong)] bg-[var(--surface)] px-3 py-2.5 text-[16px] sm:text-[14px]"
-          placeholder="Tell us about your facilities, energy sources, or reporting needs"
+          placeholder="Tell us about your facilities, energy sources, AI intelligence goals, or reporting needs"
         />
       </Field>
 
@@ -97,7 +97,7 @@ export function ContactForm() {
       )}
 
       <div className="flex flex-wrap items-center gap-4 pt-1">
-        <Button type="submit">Prepare email to the team</Button>
+        <Button type="submit">Prepare enquiry email</Button>
         <p className="max-w-[36ch] text-[12px] leading-[1.5] text-[var(--ink-muted)]">
           This preview site has no submission backend — the button opens your email app with the
           details filled in.

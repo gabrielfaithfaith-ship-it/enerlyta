@@ -28,7 +28,7 @@ export function PillarVisual({ id }: { id: string }) {
   switch (id) {
     case "consumption":
       return (
-        <VisualFrame title="Consumption trend" footnote="kWh per month">
+        <VisualFrame title="AI consumption trend" footnote="kWh per month">
           <ConsumptionTrendChart data={monthly} view="consumption" showBaseline height={230} />
           <div className="mt-3 flex flex-wrap gap-5 border-t border-[var(--line)] pt-3 font-mono text-[11px] text-[var(--ink-muted)]">
             <span>Total: {formatNumber(sumConsumption(records))} kWh</span>
@@ -38,7 +38,7 @@ export function PillarVisual({ id }: { id: string }) {
       );
     case "expenditure":
       return (
-        <VisualFrame title="Expenditure view" footnote="USD">
+        <VisualFrame title="AI expenditure view" footnote="USD">
           <ConsumptionTrendChart data={monthly} view="cost" height={230} />
           <div className="mt-3 grid grid-cols-2 gap-4 border-t border-[var(--line)] pt-3 font-mono text-[11px] text-[var(--ink-muted)]">
             <span>Total spend: {formatCurrency(sumCost(records))}</span>
@@ -48,7 +48,7 @@ export function PillarVisual({ id }: { id: string }) {
       );
     case "performance":
       return (
-        <VisualFrame title="Facility comparison" footnote="kWh per m² of floor area">
+        <VisualFrame title="AI facility comparison" footnote="kWh per m² of floor area">
           <div className="space-y-4 pt-2">
             {facilities.map((f) => (
               <div key={f.id}>
@@ -76,20 +76,20 @@ export function PillarVisual({ id }: { id: string }) {
       const series = forecastSeries(filters, 6);
       const boundary = series.find((p) => p.projectedKwh !== null)?.month ?? "";
       return (
-        <VisualFrame title="Projection" footnote="History vs projected outlook">
+        <VisualFrame title="AI projection" footnote="History vs projected outlook">
           <ForecastChart data={series} metric="kwh" boundaryMonth={boundary} height={230} />
         </VisualFrame>
       );
     }
     case "sources":
       return (
-        <VisualFrame title="Source contribution" footnote="All sources in kWh">
+        <VisualFrame title="AI source contribution" footnote="All sources in kWh">
           <SourceBreakdown items={mix} />
         </VisualFrame>
       );
     case "optimisation":
       return (
-        <VisualFrame title="Example opportunities" footnote="For investigation">
+        <VisualFrame title="AI-identified opportunities" footnote="For investigation">
           <div className="space-y-3 pt-1">
             {recommendations.slice(0, 3).map((r) => (
               <div key={r.id} className="flex items-start gap-3 border-b border-[var(--line)] pb-3 last:border-b-0">
@@ -112,7 +112,7 @@ export function PillarVisual({ id }: { id: string }) {
 
 export function IntelligenceVisual() {
   return (
-    <VisualFrame title="Example finding" footnote="From the intelligence centre">
+    <VisualFrame title="AI-detected finding" footnote="From the AI intelligence centre">
       <div className="border-l-2 border-[var(--brand)] pl-4">
         <p className="font-mono text-[11px] uppercase text-[var(--brand-deep)]">
           {findings[0].category} · {findings[0].priority} priority

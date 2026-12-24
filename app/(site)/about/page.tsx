@@ -5,25 +5,25 @@ import { ButtonLink } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "The mission and product philosophy behind Enerlyta: making complex energy information understandable and useful for global organisations.",
+    "The mission and AI-first product philosophy behind Enerlyta: making complex energy information understandable and actionable for global organisations.",
 };
 
 const principles = [
   {
-    title: "Clarity before cleverness",
-    body: "Energy decisions depend on figures people can check. Calculations, units, and assumptions should be visible rather than hidden behind a single score.",
+    title: "Transparent AI, not a black box",
+    body: "Energy decisions depend on figures people can check. AI findings should show their calculations, units, and assumptions rather than hide them behind a single score.",
   },
   {
     title: "Operational and financial context together",
-    body: "Consumption and expenditure are two views of the same activity. Separating them into different teams' spreadsheets makes both harder to interpret.",
+    body: "Consumption and expenditure are two views of the same activity. Separating them into different teams' spreadsheets makes AI interpretation of both harder to ground.",
   },
   {
-    title: "Patterns are prompts, not verdicts",
-    body: "An unusual reading deserves a clear next step, not an unsupported claim about equipment condition or guaranteed savings.",
+    title: "AI detects patterns; people decide",
+    body: "An AI-detected anomaly deserves a clear next step, not an unsupported claim about equipment condition or guaranteed savings.",
   },
   {
     title: "Built for a global market",
-    body: "Energy mix, measurement conventions, currencies, and tariff structures differ by location. The product should describe its basis rather than assume one region's rules.",
+    body: "Energy mix, measurement conventions, currencies, and tariff structures differ by location. AI-assisted analysis should describe its basis rather than assume one region's rules.",
   },
 ];
 
@@ -31,9 +31,9 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        kicker="About"
-        title="Making energy information understandable."
-        description="Enerlyta is being built for organisations that need a coherent view of energy use, expenditure, performance, and future demand across facilities and energy sources."
+        kicker="About Enerlyta"
+        title="Making energy intelligence actionable."
+        description="Enerlyta is an AI-powered energy intelligence platform that helps organisations understand, analyse and optimise their energy operations through intelligent insights, predictive analytics and data-driven recommendations."
       />
 
       <section className="container-shell py-16 md:py-20">
@@ -41,7 +41,7 @@ export default function AboutPage() {
           <div>
             <p className="section-kicker">Mission</p>
             <h2 className="mt-5 text-[clamp(1.7rem,3vw,2.4rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-balance">
-              Better energy decisions start with a shared picture of reality.
+              Better energy decisions start with AI-grounded intelligence.
             </h2>
           </div>
           <div className="space-y-5 text-[15px] leading-[1.7] text-[var(--ink-muted)]">
@@ -51,13 +51,13 @@ export default function AboutPage() {
               on-site generation reports rarely line up in unit, timing, or context.
             </p>
             <p className="text-pretty">
-              Our aim is to bring that information into one intelligent experience that explains what
-              is happening, why the figures look the way they do, and which questions deserve
-              attention first.
+              Our aim is to bring that information into one AI-powered experience that detects
+              unusual patterns, explains why the figures look the way they do, and prioritises which
+              questions deserve attention first.
             </p>
             <p className="text-pretty">
               This release is a public product preview: the website you are reading, plus a
-              self-guided interactive demo of the full workspace.
+              self-guided interactive demo of the full AI intelligence workspace.
             </p>
           </div>
         </div>
