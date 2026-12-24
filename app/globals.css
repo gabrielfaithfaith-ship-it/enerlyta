@@ -1,0 +1,182 @@
+﻿@import "tailwindcss";
+
+:root {
+  --bg: #fcfbf9;
+  --bg-subtle: #f5f3ef;
+  --surface: #ffffff;
+  --surface-alt: #f2f4f5;
+  --ink: #17191c;
+  --ink-muted: #535b65;
+  --ink-soft: #7b8490;
+  --line: #e5e7e9;
+  --line-strong: #d3d8dd;
+  --brand: #e87524;
+  --brand-deep: #c85b16;
+  --brand-soft: #fff0e5;
+  --brand-pale: #fbe0cc;
+  --success: #23845b;
+  --warning: #b7791f;
+  --critical: #c4483f;
+  --radius: 4px;
+  --radius-md: 8px;
+  --shadow-sm: 0 1px 2px rgba(23, 25, 28, 0.04), 0 2px 6px rgba(23, 25, 28, 0.02);
+  --shadow: 0 8px 24px rgba(23, 25, 28, 0.06);
+  --container: 1320px;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-soft: var(--brand-soft);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+}
+
+/* Demo dark theme (scoped) */
+.demo-dark {
+  --bg: #121416;
+  --bg-subtle: #181b1f;
+  --surface: #1c2025;
+  --surface-alt: #23282e;
+  --ink: #f3f4f5;
+  --ink-muted: #b7bec7;
+  --ink-soft: #8d969f;
+  --line: #2e353d;
+  --line-strong: #3e4752;
+  --brand: #ee8a42;
+  --brand-deep: #f29a5b;
+  --brand-soft: #3a281c;
+  --brand-pale: #4a2f1c;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #f6d9c3;
+  color: #17191c;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input, select, textarea {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  min-width: 0;
+}
+
+img, svg {
+  display: block;
+}
+
+/* Utility */
+.container-shell {
+  width: min(100% - 48px, var(--container));
+  margin-inline: auto;
+}
+@media (min-width: 768px) {
+  .container-shell {
+    width: min(100% - 96px, var(--container));
+  }
+}
+@media (min-width: 1280px) {
+  .container-shell {
+    width: min(100% - 160px, var(--container));
+  }
+}
+
+.section-kicker {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-kicker::before {
+  content: "";
+  width: 18px;
+  height: 2px;
+  background: var(--brand);
+  flex-shrink: 0;
+}
+
+.focus-ring:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* subtle grid background helper */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(23,25,28,0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23,25,28,0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.demo-dark .grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
+}
+
+/* Scrollbar (subtle) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d6dadd; border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: #b9c0c8; border: 2px solid transparent; background-clip: padding-box; }
+.demo-dark ::-webkit-scrollbar-thumb { background: #3f4750; border: 2px solid transparent; background-clip: padding-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
