@@ -49,9 +49,6 @@ export default function ContactPage() {
               >
                 {siteConfig.contactEmail}
               </a>
-              <p className="mt-2 text-[12px] text-[var(--ink-soft)]">
-                Placeholder address for this preview site.
-              </p>
             </div>
 
             <div className="mt-8">
