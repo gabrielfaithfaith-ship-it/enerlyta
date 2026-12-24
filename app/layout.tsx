@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  metadataBase: new URL("https://enerlyta.example"),
+  metadataBase: new URL("https://enerlyta.com"),
   openGraph: {
     title: `${siteConfig.name} | AI-powered energy intelligence platform`,
     description: siteConfig.description,
