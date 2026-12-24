@@ -16,7 +16,7 @@ const pillars = [
     number: "02",
     title: "Cost intelligence",
     description:
-      "Connect consumption to expenditure, unit rates, and AI-identified cost drivers so finance and operations work from the same figures.",
+      "Connect consumption to expenditure, unit rates, and cost drivers so finance and operations work from the same figures.",
     href: "/platform#expenditure",
   },
   {
@@ -30,7 +30,7 @@ const pillars = [
     number: "04",
     title: "Predictive intelligence",
     description:
-      "Explore AI-powered demand and expenditure scenarios with explicit assumptions and a clear historical boundary.",
+      "Explore demand and expenditure scenarios with explicit assumptions and a clear historical boundary.",
     href: "/platform#forecasting",
   },
   {
@@ -44,7 +44,7 @@ const pillars = [
     number: "06",
     title: "Operational optimisation",
     description:
-      "Turn AI-identified inefficiencies into prioritised opportunities for investigation, each backed by evidence and stated assumptions.",
+      "Turn detected inefficiencies into prioritised opportunities for investigation, each backed by evidence and stated assumptions.",
     href: "/platform#optimisation",
   },
 ];
@@ -139,8 +139,8 @@ export default function HomePage() {
               </div>
             ))}
             <p className="mt-5 max-w-[56ch] text-[14px] leading-[1.6] text-[var(--ink-muted)] text-pretty">
-              Enerlyta uses AI to bring these threads together, showing what changed, where it
-              happened, and what to investigate next.
+              Enerlyta brings these threads together, showing what changed, where it happened, and
+              what to investigate next.
             </p>
           </div>
         </div>
@@ -213,7 +213,7 @@ export default function HomePage() {
               {
                 step: "03",
                 title: "Explain and prioritise",
-                body: "Each AI-detected finding connects an observation to its potential operational impact and a practical next step for the team to review.",
+                body: "Each finding connects an observation to its potential operational impact and a practical next step for the team to review.",
               },
             ].map((item) => (
               <div key={item.step} className="border-t border-white/15 pt-6">
@@ -242,8 +242,8 @@ export default function HomePage() {
               storage. AI-led analysis has to hold both dimensions at once.
             </p>
             <p className="text-pretty">
-              Switch facility or reporting period and every AI-generated summary, breakdown, and
-              comparison updates from the same underlying records.
+              Switch facility or reporting period and every summary, breakdown, and comparison
+              updates from the same underlying records.
             </p>
             <ButtonLink href="/demo" variant="secondary" size="sm">
               Explore AI portfolio views
@@ -261,8 +261,8 @@ export default function HomePage() {
               Different operations, different AI energy questions.
             </h2>
             <p className="mt-4 text-[15px] leading-[1.65] text-[var(--ink-muted)] text-pretty">
-              The AI-powered platform is intended for organisations with meaningful energy use,
-              multiple sites, or more than one energy source.
+              The platform is intended for organisations with meaningful energy use, multiple sites,
+              or more than one energy source.
             </p>
           </div>
           <div className="mt-10 grid gap-x-10 border-t border-[var(--line-strong)] md:grid-cols-2">
@@ -311,9 +311,8 @@ export default function HomePage() {
               Discuss your organisation&apos;s requirements.
             </h2>
             <p className="mt-4 max-w-[44ch] text-[15px] leading-[1.65] text-[var(--ink-muted)] text-pretty">
-              Official access is approved and invited by the team. Tell us about your AI energy
-              intelligence goals, facilities, energy sources, and reporting needs to start a
-              conversation.
+              Official access is approved and invited by the team. Tell us about your facilities,
+              energy sources, and reporting needs to start a conversation.
             </p>
             <div className="mt-7">
               <ButtonLink href={siteConfig.secondaryCta.href} variant="secondary">

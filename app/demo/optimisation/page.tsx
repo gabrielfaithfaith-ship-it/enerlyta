@@ -109,7 +109,7 @@ export default function OptimisationPage() {
                   <dd className="mt-1.5 leading-[1.6] text-[var(--ink-muted)]">{item.evidence}</dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Suggested next step</dt>
+                  <dt className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Recommended investigation</dt>
                   <dd className="mt-1.5 leading-[1.6] text-[var(--ink-muted)]">{item.action}</dd>
                 </div>
                 <div>

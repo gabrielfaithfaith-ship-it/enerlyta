@@ -5,7 +5,7 @@ import type { Finding } from "./types";
 export const findings: Finding[] = [
  {
  id: "f-overnight",
- title: "Unusual overnight consumption pattern",
+ title: "AI-detected overnight consumption anomaly",
  category: "consumption",
  priority: "high",
  facilityId: "central-hotel",
@@ -14,14 +14,14 @@ export const findings: Finding[] = [
  "Grid electricity at Central Hotel sits about 11% above its baseline across the most recent three months, with the difference concentrated in overnight hours.",
  context: "Period: Oct–Dec · Grid electricity · Central Hotel",
  whyItMatters:
- "Persistent after-hours consumption may indicate equipment operating outside expected schedules or a change in facility activity. It is not evidence of a specific fault.",
+ "Persistent after-hours consumption may indicate equipment operating outside expected schedules or a change in facility activity. If sustained, it can raise out-of-hours operating cost; it is not evidence of a specific fault.",
  nextStep:
  "Review operating schedules and compare the relevant meter readings with facility activity logs before drawing conclusions.",
  caveat: "Pattern detected in the selected records; not a confirmed equipment diagnosis.",
  },
  {
  id: "f-generator",
- title: "Generator fuel contribution increased",
+ title: "AI-flagged rise in generator fuel contribution",
  category: "cost",
  priority: "high",
  facilityId: "industrial-park",
@@ -53,13 +53,13 @@ export const findings: Finding[] = [
  },
  {
  id: "f-office-afterhours",
- title: "After-hours office consumption above baseline",
+ title: "AI-flagged after-hours office consumption",
  category: "performance",
  priority: "medium",
  facilityId: "business-centre",
  sources: ["grid"],
  observation:
- "grid consumption at the Business Centre is above its baseline in August and September despite a weekday occupancy profile.",
+ "Grid consumption at the Business Centre is above its baseline in August and September despite a weekday occupancy profile.",
  context: "Period: Aug–Sep · Grid electricity · Business Centre",
  whyItMatters:
  "Higher out-of-hours demand can raise peak exposure and may reflect scheduling changes, seasonal cooling, or occupancy shifts.",

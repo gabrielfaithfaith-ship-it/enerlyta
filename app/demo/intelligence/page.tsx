@@ -27,9 +27,9 @@ export default function IntelligencePage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-[70ch] text-[13px] leading-[1.6] text-[var(--ink-muted)]">
-          Each AI-detected finding explains what the AI identified, the pattern behind it, why it
-          matters, its potential operational impact, and the recommended investigation — a prompt
-          for review, not a confirmed diagnosis.
+          Each AI-detected finding explains the pattern identified in the records, why it matters,
+          its potential operational impact, and the recommended investigation — a prompt for
+          review, not a confirmed diagnosis.
         </p>
         <InsightLabel />
       </div>
@@ -67,7 +67,7 @@ export default function IntelligencePage() {
         </Panel>
       ) : (
         <div className="grid gap-5 xl:grid-cols-[0.9fr_1.1fr]">
-          <Panel title="AI finding feed" subtitle={`${results.length} AI-detected findings`}>
+          <Panel title="AI finding feed" subtitle={`${results.length} findings`}>
             <ul className="divide-y divide-[var(--line)]">
               {results.map((finding) => {
                 const active = selected?.id === finding.id;
@@ -107,7 +107,7 @@ export default function IntelligencePage() {
                   <p className="mt-2 text-[var(--ink)]">{selected.observation}</p>
                 </div>
                 <div className="border-t border-[var(--line)] pt-5">
-                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Why it matters</h3>
+                  <h3 className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Why it matters &amp; potential impact</h3>
                   <p className="mt-2 text-[var(--ink-muted)]">{selected.whyItMatters}</p>
                 </div>
                 <div className="border-t border-[var(--line)] pt-5">

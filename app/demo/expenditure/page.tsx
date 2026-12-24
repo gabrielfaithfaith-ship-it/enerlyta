@@ -37,12 +37,12 @@ export default function ExpenditurePage() {
         />
       </div>
 
-      <Panel title="Intelligent expenditure trend" subtitle="AI-analysed monthly spend across purchased sources">
+      <Panel title="Intelligent expenditure trend" subtitle="Monthly spend across purchased sources">
         <ConsumptionTrendChart data={data.monthly} view="cost" height={290} />
       </Panel>
 
       <div className="grid gap-5 xl:grid-cols-2">
-        <Panel title="AI cost attribution by source" subtitle="Solar generation and battery discharge carry zero direct purchase cost">
+        <Panel title="Cost attribution by source" subtitle="Solar generation and battery discharge carry zero direct purchase cost">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[400px] border-collapse text-left text-[13px]">
               <thead>
@@ -87,7 +87,7 @@ export default function ExpenditurePage() {
           )}
         </Panel>
 
-        <Panel title="AI cost comparison by facility" subtitle="Purchased energy expenditure for the selected period">
+        <Panel title="Cost comparison by facility" subtitle="Purchased energy expenditure for the selected period">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[400px] border-collapse text-left text-[13px]">
               <thead>

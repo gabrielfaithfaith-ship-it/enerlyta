@@ -69,7 +69,7 @@ export const demoNav: DemoNavGroup[] = [
   },
   {
     title: "Intelligence reports",
-    items: [{ key: "reports", label: "Intelligence reports", href: "/demo/reports" }],
+    items: [{ key: "reports", label: "Explore intelligence reports", href: "/demo/reports" }],
   },
 ];
 
@@ -88,11 +88,11 @@ export const demoPageMeta: Record<string, { title: string; description: string }
   },
   expenditure: {
     title: "Cost intelligence",
-    description: "AI-powered expenditure analysis by source, facility, and unit cost.",
+    description: "Expenditure analysis by source, facility, and unit cost.",
   },
   performance: {
     title: "Performance intelligence",
-    description: "AI-powered facility performance intelligence using defined indicators and anomaly signals.",
+    description: "Facility performance intelligence using defined indicators and anomaly signals.",
   },
   sources: {
     title: "Source intelligence",
@@ -100,7 +100,7 @@ export const demoPageMeta: Record<string, { title: string; description: string }
   },
   forecasting: {
     title: "AI forecasting",
-    description: "AI-powered energy forecasting alongside historical records and stated assumptions.",
+    description: "Predictive demand and expenditure scenarios alongside historical records and stated assumptions.",
   },
   optimisation: {
     title: "AI optimisation",

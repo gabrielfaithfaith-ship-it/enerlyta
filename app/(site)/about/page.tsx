@@ -15,15 +15,15 @@ const principles = [
   },
   {
     title: "Operational and financial context together",
-    body: "Consumption and expenditure are two views of the same activity. Separating them into different teams' spreadsheets makes AI interpretation of both harder to ground.",
+    body: "Consumption and expenditure are two views of the same activity. Separating them into different teams' spreadsheets makes both harder to interpret.",
   },
   {
     title: "AI detects patterns; people decide",
-    body: "An AI-detected anomaly deserves a clear next step, not an unsupported claim about equipment condition or guaranteed savings.",
+    body: "An unusual reading deserves a clear next step, not an unsupported claim about equipment condition or guaranteed savings.",
   },
   {
     title: "Built for a global market",
-    body: "Energy mix, measurement conventions, currencies, and tariff structures differ by location. AI-assisted analysis should describe its basis rather than assume one region's rules.",
+    body: "Energy mix, measurement conventions, currencies, and tariff structures differ by location. The product should describe its basis rather than assume one region's rules.",
   },
 ];
 
@@ -41,7 +41,7 @@ export default function AboutPage() {
           <div>
             <p className="section-kicker">Mission</p>
             <h2 className="mt-5 text-[clamp(1.7rem,3vw,2.4rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-balance">
-              Better energy decisions start with AI-grounded intelligence.
+              Better energy decisions start with connected intelligence.
             </h2>
           </div>
           <div className="space-y-5 text-[15px] leading-[1.7] text-[var(--ink-muted)]">
@@ -57,7 +57,7 @@ export default function AboutPage() {
             </p>
             <p className="text-pretty">
               This release is a public product preview: the website you are reading, plus a
-              self-guided interactive demo of the full AI intelligence workspace.
+              self-guided interactive demo of the full intelligence workspace.
             </p>
           </div>
         </div>

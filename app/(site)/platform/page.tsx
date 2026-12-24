@@ -21,7 +21,7 @@ const pillars = [
   },
   {
     id: "expenditure",
-    title: "AI cost intelligence",
+    title: "Cost intelligence",
     summary: "AI connects physical energy use to expenditure, unit rates, and cost drivers so finance and operations work from the same figures.",
     inputs: "Utility spend, fuel costs, and recorded or assumed unit rates",
     analysis: "AI cost attribution by source and facility, unit-rate variance, and spending trends",
@@ -33,7 +33,7 @@ const pillars = [
     title: "AI-powered facility performance intelligence",
     summary: "Compare facilities on defined indicators using intelligent anomaly detection rather than total size alone.",
     inputs: "Consumption records, facility context, floor area, and baselines",
-    analysis: "Energy intensity, facility comparisons, and AI-detected unusual patterns",
+    analysis: "Energy intensity, facility comparisons, and detected unusual patterns",
     outputs: "Defined indicators and anomalies flagged for investigation",
     demoHref: "/demo/performance",
   },
@@ -137,8 +137,8 @@ export default function PlatformPage() {
               AI findings that show their working.
             </h2>
             <p className="mt-4 max-w-[48ch] text-[15px] leading-[1.65] text-[var(--ink-muted)] text-pretty">
-              Each AI-detected finding connects an observation to the data behind it, why it matters,
-              its potential operational impact, and a suggested next step. Patterns are treated as
+              Each finding connects an observation to the data behind it, why it matters, its
+              potential operational impact, and a suggested next step. Patterns are treated as
               prompts for investigation, not confirmed diagnoses.
             </p>
             <div className="mt-6">

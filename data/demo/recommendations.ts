@@ -9,7 +9,7 @@ export const recommendations: Recommendation[] = [
  category: "consumption",
  priority: "high",
  evidence:
- "grid consumption in the most recent three months is approximately 11% above its baseline, concentrated outside core operating hours.",
+ "Grid consumption in the most recent three months is approximately 11% above its baseline, concentrated outside core operating hours.",
  action:
  "Compare overnight equipment schedules with occupancy and activity records, then identify any systems that can be reviewed with facility operators.",
  impact: "Estimated range: 4–7% of the facility's grid consumption",
@@ -23,7 +23,7 @@ export const recommendations: Recommendation[] = [
  category: "cost",
  priority: "high",
  evidence:
- "generator fuel consumption increases from September onward relative to earlier months and to the baseline.",
+ "Generator fuel consumption increases from September onward relative to earlier months and to the baseline.",
  action:
  "Review generator runtime logs, fuel records, and grid supply events to determine whether the change reflects testing, outages, or operational demand.",
  impact: "Estimated range: 8–14% of the facility's generator fuel spend",

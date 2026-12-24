@@ -82,7 +82,7 @@ export default function DemoOverviewPage() {
       <div className="grid gap-5 xl:grid-cols-[1.15fr_0.85fr]">
         <Panel
           title="AI facility performance"
-          subtitle="AI-compared using the current facility, period, and source selection"
+          subtitle="Compared using the current facility, period, and source selection"
           action={
             <Link
               href="/demo/performance"
@@ -165,7 +165,7 @@ export default function DemoOverviewPage() {
         </Panel>
       </div>
 
-      <Panel title="AI performance summary" subtitle="Defined indicators and AI-detected patterns, not efficiency verdicts">
+      <Panel title="AI performance summary" subtitle="Defined indicators and detected patterns, not efficiency verdicts">
         <div className="grid gap-5 text-[13px] md:grid-cols-3">
           <div>
             <p className="font-mono text-[11px] uppercase text-[var(--ink-soft)]">Highest intensity</p>

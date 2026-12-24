@@ -71,7 +71,7 @@ const industries = [
     questions: [
       "When do daily and monthly demand peaks occur, and how stable are they?",
       "How do energy costs per square metre compare across warehouses?",
-      "What AI-powered demand outlook should be considered before seasonal volume changes?",
+      "What predictive demand outlook should be considered before seasonal volume changes?",
     ],
   },
   {

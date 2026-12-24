@@ -30,7 +30,7 @@ const explainers = [
     title: "How to read an AI energy forecast",
     topic: "Predictive intelligence",
     summary: "An AI projection should make its history, horizon, assumptions, and uncertainty visible.",
-    body: "Any forward-looking energy view rests on assumptions about demand, rates, and seasonality. Separating recorded history from projected values, stating the forecast horizon, and showing a plausible range helps teams evaluate an AI-assisted scenario without mistaking a projection for a prediction.",
+    body: "Any forward-looking energy view rests on assumptions about demand, rates, and seasonality. Separating recorded history from projected values, stating the forecast horizon, and showing a plausible range helps teams evaluate a predictive scenario without mistaking a projection for a prediction.",
   },
 ];
 

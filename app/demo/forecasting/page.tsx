@@ -141,8 +141,8 @@ export default function ForecastingPage() {
             not a statistical confidence interval.
           </p>
           <p className="mt-4 text-[13px] leading-[1.65] text-[var(--ink-muted)]">
-            Use this view to explore how AI-powered demand and expenditure scenarios are presented —
-            a starting point for discussion ahead of any operational forecasting.
+            Use this view to explore how demand and expenditure scenarios are presented — a starting
+            point for discussion ahead of any operational forecasting.
           </p>
         </Panel>
       </div>
