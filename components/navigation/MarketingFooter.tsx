@@ -16,9 +16,6 @@ export function MarketingFooter() {
               An AI-powered energy intelligence platform for organisations with complex facilities
               and multiple energy sources.
             </p>
-            <p className="mt-6 font-mono text-[12px] leading-[1.6] text-[#8E959C]">
-              The interactive demo runs on a built-in dataset and is not connected to live energy systems.
-            </p>
           </div>
 
           <div className="grid gap-8 sm:grid-cols-3">
